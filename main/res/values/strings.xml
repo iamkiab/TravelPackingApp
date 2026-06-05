@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TravelPackingApp</string>
+    <string name="item_name_hint">Item Name</string>
+    <string name="category_hint">Category</string>
+    <string name="quantity_hint">Quantity</string>
+    <string name="comments_hint">Comments</string>
+    <string name="btn_add_to_list">Add to Packing list</string>
+    <string name="btn_second_screen">Second screen</string>
+    <string name="btn_exit">Exit</string>
+    <string name="packing_list_title">Packing List Summary</string>
+    <string name="items_empty">No items in the packing list.</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_display_all">Display All</string>
+    <string name="btn_qty_filter">Qty >= 2</string>
+    <string name="msg_fill_fields">Please fill in all fields</string>
+    <string name="msg_item_added">Item added Successfully</string>
+    <string name="msg_invalid_quantity">Quantity must be a number</string>
+    <string name="txt_output_placeholder">Output will appear here</string>
+    <string name="travel_packing_app">Travel Packing App</string>
+</resources>
